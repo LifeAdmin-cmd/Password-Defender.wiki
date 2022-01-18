@@ -7,3 +7,4 @@ At the daily stand-ups in the morning, we planned what we wanted to do at this p
 
 # UML Diagrams
 In every sprint we also made a new, reworked UML diagram to keep track of the project. Through the UML diagrams we always could keep an overview over the dependencies of the classes and structure our code better.
+![](https://cdn.discordapp.com/attachments/916980617219022913/930383702016540682/src_diagram.png)
