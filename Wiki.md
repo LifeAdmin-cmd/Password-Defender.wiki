@@ -10,3 +10,6 @@ In every sprint, we also made a new, reworked UML diagram to keep track of the p
 ![](https://cdn.discordapp.com/attachments/916980617219022913/930383702016540682/src_diagram.png)
 
 # Learning goals
+
+# Criteria
+
