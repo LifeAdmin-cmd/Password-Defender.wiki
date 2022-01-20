@@ -13,3 +13,11 @@ In every sprint, we also made a new, reworked UML diagram to keep track of the p
 
 # Criteria
 
+For the first criteria, we have put hard work into making the game enjoyable for the user ( more specifically kids ), we have simplified the game by making it understandable for the age. We have also paid attention to our vocabulary, making words simple and readable. Paid attention to any remarks and extra features needed from the user’s to enjoy the game
+
+
+The second criteria mention recreating user stories. We have recreated many requests of our user’s like Shop, cosmetics and skins, teleportation portals, scores etc. The feedback of our users was discussed with them to get the best outcome for everyone.
+
+For the 3rd criteria our team has kept and improved on the existing diagrams the whole time to keep track of our work and come back when the time is necessary, we have thoroughly discussed our changes with our project supervisor, our code always relates to our UML Diagrams.
+
+The fourth criteria talk about team planning skills. Our team has daily morning stand-ups to discuss and evaluate what has been done and what needs to be done next, discussions most of the time have the presence of our project supervisor. All of our progress for the day and for the sprint is written down in our Github's project tab.
