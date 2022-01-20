@@ -11,6 +11,8 @@ In every sprint, we also made a new, reworked UML diagram to keep track of the p
 
 # Learning goals
 
+Our main question is how to choose and protect your password? The goal is to teach implementing cyber security in everyday lives. Our game teaches all that by showing the consequences of having a bad password and preventing further computer infection. With this in mind, our game would relate to terms such as “Educational Games” and “Serious Games” which’s goal is to teach children something but our game offers fun nonetheless. As well as teaching terms like Anti-Virus, Firewall and VPN with adequate explanation to those terms, this will set the user’s to the path of cybersecurity / stay safe online.
+
 # Criteria
 
 For the first criteria, we have put hard work into making the game enjoyable for the user ( more specifically kids ), we have simplified the game by making it understandable for the age. We have also paid attention to our vocabulary, making words simple and readable. Paid attention to any remarks and extra features needed from the user’s to enjoy the game
