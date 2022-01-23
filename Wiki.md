@@ -7,7 +7,7 @@ Each week our team has weekly sprint planning about our work for the next few da
 
 # UML Diagrams
 In every sprint, we also made a new, reworked UML diagram to keep track of the project. Through the UML diagrams, we always could keep an overview of the dependencies of the classes and structure our code better.
-![](https://cdn.discordapp.com/attachments/916980617219022913/930383702016540682/src_diagram.png)
+![](https://media.discordapp.net/attachments/916980617219022913/934547917652492308/UML_Diagram_3.png?width=1006&height=671)
 
 # Learning goals
 
